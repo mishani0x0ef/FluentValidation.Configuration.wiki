@@ -10,7 +10,7 @@ If you just want to get quick start without extra information - visit [main page
 
 I suggest you to start with [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concept) to get acquainted with some base points. It will give you advices how to design your validation configuration.
 
-Then you can go deeper and read more about structural parts of the [Validation Concepts] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concepts), their purpose and examples of usage. You also can find answers for some specific questions there.
+Then you can go deeper and read more about structural parts of the [Validation Concepts] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concept), their purpose and examples of usage. You also can find answers for some specific questions there.
 
 # FAQ
 
@@ -20,7 +20,7 @@ Lets cover some main question.
 
 [FluentValidation] (https://github.com/JeremySkinner/FluentValidation) library provide abilities to create powerful validators. However storing and resolving validators are out of library's scope.
 
-**FluentValidation.Configuration** cover that blank by providing you with functionality to store and get validators. And as you will see in [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concepts) chapter it allow you to use pretty strict way to manage your validators.
+**FluentValidation.Configuration** cover that blank by providing you with functionality to store and get validators. And as you will see in [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concept) chapter it allow you to use pretty strict way to manage your validators.
 
 ## When should I start to use it?
 
