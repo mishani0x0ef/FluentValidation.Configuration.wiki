@@ -8,9 +8,9 @@ If you just want to get quick start without extra information - visit [main page
 
 # How to read wiki
 
-I suggest you to start with [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation_Concept) to get acquainted with some base points. It will give you advices how to design your validation configuration.
+I suggest you to start with [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concept) to get acquainted with some base points. It will give you advices how to design your validation configuration.
 
-Then you can go deeper and read more about structural parts of the [Validation Concepts] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation_Concepts), their purpose and examples of usage. You also can find answers for some specific questions there.
+Then you can go deeper and read more about structural parts of the [Validation Concepts] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concepts), their purpose and examples of usage. You also can find answers for some specific questions there.
 
 # FAQ
 
@@ -20,7 +20,7 @@ Lets cover some main question.
 
 [FluentValidation] (https://github.com/JeremySkinner/FluentValidation) library provide abilities to create powerful validators. However storing and resolving validators are out of library's scope.
 
-**FluentValidation.Configuration** cover that blank by providing you with functionality to store and get validators. And as you will see in [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation_Concepts) chapter it allow you to use pretty strict way to manage your validators.
+**FluentValidation.Configuration** cover that blank by providing you with functionality to store and get validators. And as you will see in [Validation Concept] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Concepts) chapter it allow you to use pretty strict way to manage your validators.
 
 ## When should I start to use it?
 
@@ -32,7 +32,7 @@ If you have your custom logic for validators management **FluentValidation.Confi
 
 It's an option to use DI library such as **Ninject** for registration of your validators. However it will be focused only on bind and resolve of validator types (because this is the main idea of DI libraries and it's fine).
 
-From other hand **FluentValidation.Configuration** is oriented on type you want to validate. It's also provide additional functionality that related to configuration of validators such as dynamic validator setup (described in chapter [Validation Configuration] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation_Configuration)). As you understand DI library cannot cover such specific functions.
+From other hand **FluentValidation.Configuration** is oriented on type you want to validate. It's also provide additional functionality that related to configuration of validators such as dynamic validator setup (described in chapter [Validation Configuration] (https://github.com/mishani0x0ef/FluentValidation.Configuration/wiki/Validation-Configuration)). As you understand DI library cannot cover such specific functions.
 
 ## Does this library have support of Jeremy Skinner?
 
